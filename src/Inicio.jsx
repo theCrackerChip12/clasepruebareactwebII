@@ -13,6 +13,7 @@ export default function Inicio(){
     return(
         <div>
             <h1>Inicio</h1>
+            <h2>Inicio de esta pagina, señores</h2>
             <h4>Cantidad total de clicks: {contadorGeneral}</h4>
             {/* Componentes propios */}
             <Propio titulo="Titulo nuevo" descripcion="Este es un nuevo titulo" nombre="Juan" funcionContadorGeneral={incrementarContador}/>
